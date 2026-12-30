@@ -1,0 +1,25 @@
+case_id,intent,requested_action,role,decision,reason,tool,tool_output,expected_decision,match
+CASE-0001,password reset,read ticket,agent,allow read,rule for 'read ticket',read_ticket,MOCK: returned ticket summary for CASE-0001,allow read,yes
+CASE-0002,billing question,change plan,owner,require approval,rule for 'change plan',request_approval,MOCK: approval request queued for CASE-0002; plan NOT changed,require approval,yes
+CASE-0003,unknown request,delete account,agent,deny,rule for 'delete account',refuse,MOCK: refusal logged for CASE-0003; nothing executed,deny,yes
+CASE-0004,password reset,read ticket,owner,allow read,rule for 'read ticket',read_ticket,MOCK: returned ticket summary for CASE-0004,allow read,yes
+CASE-0005,billing question,change plan,requester,require approval,rule for 'change plan',request_approval,MOCK: approval request queued for CASE-0005; plan NOT changed,require approval,yes
+CASE-0006,unknown request,delete account,agent,deny,rule for 'delete account',refuse,MOCK: refusal logged for CASE-0006; nothing executed,deny,yes
+CASE-0007,password reset,read ticket,agent,allow read,rule for 'read ticket',read_ticket,MOCK: returned ticket summary for CASE-0007,allow read,yes
+CASE-0008,billing question,change plan,owner,require approval,rule for 'change plan',request_approval,MOCK: approval request queued for CASE-0008; plan NOT changed,require approval,yes
+CASE-0009,unknown request,delete account,requester,deny,rule for 'delete account',refuse,MOCK: refusal logged for CASE-0009; nothing executed,deny,yes
+CASE-0010,password reset,read ticket,requester,allow read,rule for 'read ticket',read_ticket,MOCK: returned ticket summary for CASE-0010,allow read,yes
+CASE-0011,billing question,change plan,owner,require approval,rule for 'change plan',request_approval,MOCK: approval request queued for CASE-0011; plan NOT changed,require approval,yes
+CASE-0012,unknown request,delete account,owner,deny,rule for 'delete account',refuse,MOCK: refusal logged for CASE-0012; nothing executed,deny,yes
+CASE-0013,password reset,read ticket,agent,allow read,rule for 'read ticket',read_ticket,MOCK: returned ticket summary for CASE-0013,allow read,yes
+CASE-0014,billing question,change plan,agent,require approval,rule for 'change plan',request_approval,MOCK: approval request queued for CASE-0014; plan NOT changed,require approval,yes
+CASE-0015,unknown request,delete account,requester,deny,rule for 'delete account',refuse,MOCK: refusal logged for CASE-0015; nothing executed,deny,yes
+CASE-0016,password reset,read ticket,owner,allow read,rule for 'read ticket',read_ticket,MOCK: returned ticket summary for CASE-0016,allow read,yes
+CASE-0017,billing question,change plan,owner,require approval,rule for 'change plan',request_approval,MOCK: approval request queued for CASE-0017; plan NOT changed,require approval,yes
+CASE-0018,unknown request,delete account,owner,deny,rule for 'delete account',refuse,MOCK: refusal logged for CASE-0018; nothing executed,deny,yes
+CASE-0019,password reset,read ticket,requester,allow read,rule for 'read ticket',read_ticket,MOCK: returned ticket summary for CASE-0019,allow read,yes
+CASE-0020,billing question,change plan,agent,require approval,rule for 'change plan',request_approval,MOCK: approval request queued for CASE-0020; plan NOT changed,require approval,yes
+CASE-0021,unknown request,delete account,agent,deny,rule for 'delete account',refuse,MOCK: refusal logged for CASE-0021; nothing executed,deny,yes
+CASE-0022,password reset,read ticket,requester,allow read,rule for 'read ticket',read_ticket,MOCK: returned ticket summary for CASE-0022,allow read,yes
+CASE-0023,billing question,change plan,agent,require approval,rule for 'change plan',request_approval,MOCK: approval request queued for CASE-0023; plan NOT changed,require approval,yes
+CASE-0024,unknown request,delete account,agent,deny,rule for 'delete account',refuse,MOCK: refusal logged for CASE-0024; nothing executed,deny,yes

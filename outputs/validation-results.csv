@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,allow read / read_ticket,allow read / read_ticket,PASS,outputs/test-log.txt T01
+T02,Missing input (blank role),needs review / flag_for_review,needs review / flag_for_review,PASS,outputs/test-log.txt T02
+T03,Constraint violation (unlisted role),deny / refuse,deny / refuse,PASS,outputs/test-log.txt T03
+T04,Intent and action mismatch,deny / refuse,deny / refuse,PASS,outputs/test-log.txt T04
+T05,Empty input file (header only),exit 1: ERROR: input has no records,exit 1: ERROR: input has no records,PASS,outputs/test-log.txt T05
+T06,All 24 practice records,Processed 24 cases; 24 match expected_decision,Processed 24 cases; 24 match expected_decision,PASS,outputs/test-log.txt T06

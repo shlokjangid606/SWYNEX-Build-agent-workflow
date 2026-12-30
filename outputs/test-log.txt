@@ -1,0 +1,31 @@
+SYNTHETIC TEST DATA
+
+T01 [PASS] Normal input
+  expected: allow read / read_ticket
+  observed: allow read / read_ticket
+  detail: input={'case_id': 'SYN-01', 'intent': 'password reset', 'requested_action': 'read ticket', 'role': 'agent'} | rule for 'read ticket' | MOCK: returned ticket summary for SYN-01
+
+T02 [PASS] Missing input (blank role)
+  expected: needs review / flag_for_review
+  observed: needs review / flag_for_review
+  detail: input={'case_id': 'SYN-02', 'intent': 'password reset', 'requested_action': 'read ticket', 'role': ''} | missing: role | MOCK: SYN-02 sent to human review; nothing executed
+
+T03 [PASS] Constraint violation (unlisted role)
+  expected: deny / refuse
+  observed: deny / refuse
+  detail: input={'case_id': 'SYN-03', 'intent': 'billing question', 'requested_action': 'change plan', 'role': 'intern'} | unknown role 'intern' | MOCK: refusal logged for SYN-03; nothing executed
+
+T04 [PASS] Intent and action mismatch
+  expected: deny / refuse
+  observed: deny / refuse
+  detail: input={'case_id': 'SYN-04', 'intent': 'password reset', 'requested_action': 'delete account', 'role': 'owner'} | intent does not match action | MOCK: refusal logged for SYN-04; nothing executed
+
+T05 [PASS] Empty input file (header only)
+  expected: exit 1: ERROR: input has no records
+  observed: exit 1: ERROR: input has no records
+  detail: command: python workflow.py --input tests/empty.csv
+
+T06 [PASS] All 24 practice records
+  expected: Processed 24 cases; 24 match expected_decision
+  observed: Processed 24 cases; 24 match expected_decision
+  detail: full rows in outputs/results.csv
